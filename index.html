@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Infinity Computer Solutions - Soluciones tecnológicas para tu negocio. Ofrecemos sistemas POS, chatbots con IA y más.">
+    <title>Infinity Computer Solutions - Transforma tu negocio</title>
+    <link rel="stylesheet" href="styles.css?v=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Infinity Computer Solutions</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#soluciones">Soluciones</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#tecnologia">Tecnología</a></li>
+                <li><a href="#contacto" class="btn-contacto">Contáctanos</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Menú" aria-expanded="false" aria-controls="nav-menu">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Transforma tu negocio con tecnología inteligente</h1>
+                <p>Optimiza tu negocio con soluciones tecnológicas accesibles, seguras y escalables.</p>
+                <div class="cta-buttons">
+                    <a href="https://quickposs.com.mx/" class="btn btn-primary">Solicitar Demostración</a>
+                    <a href="#soluciones" class="btn btn-secondary">Conoce más</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-container">
+                    <img src="imagenes/IMAGEN4-Photoroom.png" alt="QuickPOS - Sistema de Punto de Venta" width="600" height="400" loading="lazy">
+                    <div class="hero-image-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Banner de Descarga -->
+    <section class="download-banner">
+        <div class="banner-container">
+            <div class="banner-content">
+                <div class="banner-text">
+                    <h3>¡Descarga QuickPOS ahora!</h3>
+                    <p>Transforma la gestión de tu negocio con nuestra aplicación de punto de venta</p>
+                </div>
+                <div class="banner-features">
+                    <span><i class="fas fa-check"></i> Fácil de usar</span>
+                    <span><i class="fas fa-check"></i> Totalmente personalizable</span>
+                    <span><i class="fas fa-check"></i> Soporte 24/7</span>
+                </div>
+                <button id="downloadBtn" class="banner-download-btn" aria-label="Descargar QuickPOS versión 1.0">
+                    <i class="fas fa-download" aria-hidden="true"></i> Descargar QuickPOS v1.0
+                    <span class="file-info">
+                        25MB • <i class="fab fa-android" aria-hidden="true"></i> Android 7.0+
+                    </span>
+                </button>
+            </div>
+            <div class="banner-image">
+                <img src="imagenes/IMAGEN4-Photoroom.png" alt="QuickPOS">
+            </div>
+        </div>
+    </section>
+    <div class="trust-badges" role="region" aria-label="Garantías de confianza">
+        <div class="trust-item">
+            <i class="fas fa-shield-alt"></i>
+            <span>Seguro y confiable</span>
+        </div>
+        <div class="trust-item">
+            <i class="fas fa-sync"></i>
+            <span>Actualizaciones gratuitas</span>
+        </div>
+        <div class="trust-item">
+            <i class="fas fa-headset"></i>
+          
+            <span>Soporte dedicado</span>
+        </div>
+    </div>
+    <!-- Modal de Tutorial -->
+    <div id="tutorialModal" class="modal" role="dialog" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Guía de Instalación</h2>
+                <button type="button" class="close-modal" aria-label="Cerrar">&times;</button>
+            </div>
+            <div class="tutorial-steps">
+                <!-- Paso 1 -->
+                <div class="step active" id="step1">
+                    <h3>Paso 1: Descarga la aplicación</h3>
+                    <p>
+                        Esta aplicación es para <strong>dispositivos Android</strong>.
+                        Haz clic en el botón de abajo para descargar el archivo APK.
+                    </p>
+                    <button class="btn btn-primary" id="downloadApkBtn">
+                        <i class="fas fa-download"></i>
+                        Descargar APK
+                        <i class="fab fa-android" aria-hidden="true"></i>
+                    </button>
+                    <p class="note">
+                        <i class="fab fa-android" aria-hidden="true"></i>
+                        Nota: Es posible que necesites permitir la instalación de aplicaciones de fuentes desconocidas
+                        en la configuración de tu dispositivo Android.
+                    </p>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="step" id="step2">
+                    <h3>Paso 2: Instala la aplicación</h3>
+                    <ol>
+                        <li>Abre el archivo descargado desde la bandeja de notificaciones o la carpeta de descargas.</li>
+                        <li>Toca "Instalar" cuando se te solicite.</li>
+                        <li>Espera a que termine la instalación.</li>
+                    </ol>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="step" id="step3">
+                    <h3>Paso 3: Configuración inicial</h3>
+                    <ol>
+                        <li>Abre la aplicación QuickPOS.</li>
+                        <li>Sigue las instrucciones en pantalla para configurar tu cuenta.</li>
+                        <li>¡Listo! Ya puedes comenzar a usar QuickPOS.</li>
+                    </ol>
+                    <div class="success-message">
+                        <i class="fas fa-check-circle"></i>
+                        <h4>¡Instalación completada con éxito!</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="tutorial-navigation">
+                <button id="prevStep" class="btn btn-secondary" disabled>Anterior</button>
+                <div class="step-indicators">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button id="nextStep" class="btn btn-primary">Siguiente</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Soluciones -->
+    <section id="soluciones" class="solutions">
+        <h2>Nuestras Soluciones</h2>
+        <div class="solutions-grid">
+            <div class="solution-card">
+                <div class="icon"><i class="fas fa-cash-register"></i></div>
+                <h3>Sistema de Punto de Venta (POS)</h3>
+                <ul>
+                    <li>Gestión integral de ventas, inventario y finanzas</li>
+                    <li>Interfaz intuitiva y fácil de usar</li>
+                    <li>Multiplataforma y modular</li>
+                    <li>Análisis de datos en tiempo real</li>
+                    <li>Alta seguridad y disponibilidad (99.2%)</li>
+                </ul>
+            </div>
+            <div class="solution-card">
+                <div class="icon"><i class="fas fa-robot"></i></div>
+                <h3>Chatbot Inteligente con IA</h3>
+                <ul>
+                    <li>Atención automatizada 24/7</li>
+                    <li>Precisión del 92% en comprensión</li>
+                    <li>Integración vía API RESTful</li>
+                    <li>Respuestas personalizadas</li>
+                    <li>Tiempo de respuesta: 1.2 segundos</li>
+                </ul>
+            </div>
+            <div class="solution-card">
+                <div class="icon"><i class="fas fa-file-contract"></i></div>
+                <h3>Agente Contratos</h3>
+                <p>Genera contratos profesionales automáticamente desde Telegram con solo un mensaje de voz.</p>
+                <ul>
+                    <li>Transcripción y análisis automático</li>
+                    <li>Generación de PDF legalmente válido</li>
+                    <li>Cumplimiento normativo garantizado</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section id="beneficios" class="benefits">
+        <h2>Beneficios para tu empresa</h2>
+        <div class="benefits-grid">
+            <div class="benefit-item">
+                <i class="fas fa-chart-line"></i>
+                <h3>Reducción de costos</h3>
+                <p>Automatiza procesos y reduce gastos operativos.</p>
+            </div>
+            <div class="benefit-item">
+                <i class="fas fa-robot"></i>
+                <h3>Automatización</h3>
+                <p>Elimina tareas repetitivas y aumenta la productividad.</p>
+            </div>
+            <div class="benefit-item">
+                <i class="fas fa-chart-pie"></i>
+                <h3>Análisis en tiempo real</h3>
+                <p>Toma decisiones basadas en datos actualizados.</p>
+            </div>
+            <div class="benefit-item">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Seguridad</h3>
+                <p>Protección de datos y cumplimiento normativo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tecnología -->
+    <section id="tecnologia" class="technology">
+        <div class="tech-particles" id="techParticles" aria-hidden="true"></div>
+        <div class="tech-connections" id="techConnections" aria-hidden="true"></div>
+        
+        <div class="tech-container">
+            <h2 data-text="Tecnología de Vanguardia">Tecnología de Vanguardia</h2>
+            
+            <div class="tech-card">
+                <div class="tech-stack">
+                    <div class="tech-item distort-hover" data-tooltip="Python - Potente y versátil">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                        <div class="tech-glow"></div>
+                    </div>
+                    <div class="tech-item distort-hover" data-tooltip="TensorFlow - Inteligencia Artificial">
+                        <i class="fas fa-brain"></i>
+                        <span>TensorFlow</span>
+                        <div class="tech-glow"></div>
+                    </div>
+                    <div class="tech-item distort-hover" data-tooltip="AWS - Infraestructura en la nube">
+                        <i class="fab fa-aws"></i>
+                        <span>AWS</span>
+                        <div class="tech-glow"></div>
+                    </div>
+                    <div class="tech-item distort-hover" data-tooltip="PostgreSQL - Base de datos avanzada">
+                        <i class="fas fa-database"></i>
+                        <span>PostgreSQL</span>
+                        <div class="tech-glow"></div>
+                    </div>
+                    <div class="tech-item distort-hover" data-tooltip="React - Interfaces dinámicas">
+                        <i class="fab fa-react"></i>
+                        <span>React</span>
+                        <div class="tech-glow"></div>
+                    </div>
+                    <div class="tech-item distort-hover" data-tooltip="Node.js - Backend escalable">
+                        <i class="fab fa-node-js"></i>
+                        <span>Node.js</span>
+                        <div class="tech-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="tech-details">
+                    <p>Nuestro stack tecnológico de vanguardia está diseñado para ofrecer soluciones innovadoras y escalables que impulsan el éxito de tu negocio en la era digital.</p>
+                    
+                    <div class="tech-features">
+                        <div class="tech-feature" data-aos="fade-up">
+                            <i class="fas fa-bolt"></i>
+                            <h4>Alto Rendimiento</h4>
+                            <p>Optimizado para máxima velocidad y eficiencia</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        <div class="tech-feature" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                            <h4>Escalabilidad</h4>
+                            <p>Crecimiento automático según la demanda</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        <div class="tech-feature" data-aos="fade-up" data-aos-delay="200">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Seguridad Avanzada</h4>
+                            <p>Protección de datos de nivel empresarial</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                        <div class="tech-feature" data-aos="fade-up" data-aos-delay="300">
+                            <i class="fas fa-plug"></i>
+                            <h4>Integración Total</h4>
+                            <p>Conexión perfecta con tus sistemas</p>
+                            <div class="feature-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script>
+            // Efecto de partículas flotantes
+            document.addEventListener('DOMContentLoaded', function() {
+                const container = document.getElementById('techParticles');
+                const connections = document.getElementById('techConnections');
+                
+                if (!container) return;
+                
+                // Crear partículas
+                function createParticles() {
+                    const particleCount = 20;
+                    const colors = ['rgba(99, 102, 241, 0.4)', 'rgba(167, 139, 250, 0.4)', 'rgba(124, 58, 237, 0.4)'];
+                    
+                    for (let i = 0; i < particleCount; i++) {
+                        const particle = document.createElement('div');
+                        particle.className = 'tech-particle';
+                        
+                        // Tamaño aleatorio entre 3px y 8px
+                        const size = Math.random() * 5 + 3;
+                        particle.style.width = `${size}px`;
+                        particle.style.height = `${size}px`;
+                        
+                        // Posición inicial aleatoria
+                        const posX = Math.random() * 100;
+                        const posY = Math.random() * 100;
+                        
+                        // Duración de la animación entre 15s y 30s
+                        const duration = Math.random() * 15 + 15;
+                        const delay = Math.random() * -30;
+                        
+                        // Color aleatorio
+                        const color = colors[Math.floor(Math.random() * colors.length)];
+                        
+                        particle.style.background = color;
+                        particle.style.left = `${posX}%`;
+                        particle.style.top = `${posY}%`;
+                        particle.style.animation = `float ${duration}s linear infinite`;
+                        particle.style.animationDelay = `${delay}s`;
+                        
+                        container.appendChild(particle);
+                    }
+                }
+                
+                // Crear conexiones entre elementos
+                function createConnections() {
+                    const items = document.querySelectorAll('.tech-item');
+                    const features = document.querySelectorAll('.tech-feature');
+                    
+                    // Conectar elementos de la pila tecnológica
+                    for (let i = 0; i < items.length - 1; i++) {
+                        createConnection(items[i], items[i + 1]);
+                    }
+                    
+                    // Conectar características con elementos de la pila
+                    features.forEach(feature => {
+                        const randomItem = items[Math.floor(Math.random() * items.length)];
+                        createConnection(feature, randomItem);
+                    });
+                }
+                
+                function createConnection(el1, el2) {
+                    const line = document.createElement('div');
+                    line.className = 'connection-line';
+                    connections.appendChild(line);
+                    
+                    function updateLine() {
+                        const rect1 = el1.getBoundingClientRect();
+                        const rect2 = el2.getBoundingClientRect();
+                        
+                        const x1 = rect1.left + rect1.width / 2;
+                        const y1 = rect1.top + rect1.height / 2;
+                        const x2 = rect2.left + rect2.width / 2;
+                        const y2 = rect2.top + rect2.height / 2;
+                        
+                        const length = Math.sqrt(Math.pow(x2 - x1, 2) + Math.pow(y2 - y1, 2));
+                        const angle = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
+                        
+                        line.style.width = `${length}px`;
+                        line.style.transform = `rotate(${angle}deg)`;
+                        line.style.left = `${x1}px`;
+                        line.style.top = `${y1}px`;
+                    }
+                    
+                    // Actualizar posición de la línea al cargar y redimensionar
+                    updateLine();
+                    window.addEventListener('resize', updateLine);
+                    
+                    // Actualizar posición de la línea al hacer scroll
+                    window.addEventListener('scroll', updateLine);
+                }
+                
+                // Inicializar efectos
+                createParticles();
+                setTimeout(createConnections, 1000); // Esperar a que se cargue el diseño
+                
+                // Efecto de inclinación 3D en el contenedor
+                const techContainer = document.querySelector('.tech-container');
+                
+                techContainer.addEventListener('mousemove', (e) => {
+                    const { left, top, width, height } = techContainer.getBoundingClientRect();
+                    const x = (e.clientX - left) / width - 0.5;
+                    const y = (e.clientY - top) / height - 0.5;
+                    
+                    techContainer.style.transform = `perspective(1000px) rotateX(${y * 5}deg) rotateY(${-x * 5}deg)`;
+                });
+                
+                techContainer.addEventListener('mouseleave', () => {
+                    techContainer.style.transform = 'perspective(1000px) rotateX(0) rotateY(0)';
+                });
+                
+                // Tooltips para los elementos de tecnología
+                const techItems = document.querySelectorAll('.tech-item');
+                
+                techItems.forEach(item => {
+                    const tooltip = document.createElement('div');
+                    tooltip.className = 'tech-tooltip';
+                    tooltip.textContent = item.getAttribute('data-tooltip') || '';
+                    document.body.appendChild(tooltip);
+                    
+                    item.addEventListener('mousemove', (e) => {
+                        tooltip.style.display = 'block';
+                        tooltip.style.left = `${e.pageX + 15}px`;
+                        tooltip.style.top = `${e.pageY + 15}px`;
+                    });
+                    
+                    item.addEventListener('mouseleave', () => {
+                        tooltip.style.display = 'none';
+                    });
+                });
+            });
+        </script>
+        
+        <style>
+            /* Estilos para los tooltips */
+            .tech-tooltip {
+                position: fixed;
+                background: rgba(30, 25, 70, 0.9);
+                color: #fff;
+                padding: 8px 16px;
+                border-radius: 6px;
+                font-size: 0.9rem;
+                pointer-events: none;
+                z-index: 1000;
+                display: none;
+                backdrop-filter: blur(10px);
+                border: 1px solid rgba(99, 102, 241, 0.3);
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+                max-width: 250px;
+                text-align: center;
+                transform: translateY(10px);
+                opacity: 0;
+                transition: all 0.2s ease;
+            }
+            
+            .tech-item:hover .tech-tooltip {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            
+            /* Efecto de brillo al pasar el ratón */
+            .tech-glow, .feature-glow {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                border-radius: inherit;
+                background: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.1), transparent 70%);
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                pointer-events: none;
+            }
+            
+            .tech-item:hover .tech-glow,
+            .tech-feature:hover .feature-glow {
+                opacity: 1;
+            }
+        </style>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="contact-particles" id="contactParticles"></div>
+        <h2>Contáctanos</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>¿Listo para digitalizar tu negocio?</h3>
+                <p><i class="fas fa-envelope"></i> info@infinitycs.com</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Principal #123, Ciudad</p>
+                <p><i class="fas fa-clock"></i> Lun-Vie: 9:00 AM - 6:00 PM</p>
+                
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="fullName">Nombre completo</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="service">Servicio de interés</label>
+                    <select id="service" name="service" required>
+                        <option value="" disabled selected>Selecciona un servicio</option>
+                        <option value="web">Desarrollo Web</option>
+                        <option value="app">Aplicaciones Móviles</option>
+                        <option value="ai">Inteligencia Artificial</option>
+                        <option value="consulting">Consultoría</option>
+                        <option value="ecommerce">e-Commerce</option>
+                        <option value="marketing">Marketing Digital</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" placeholder="Cuéntanos sobre tu proyecto" rows="5" required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                <button type="submit">
+                    <span>Enviar Mensaje</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Infinity Computer Solutions</h3>
+                <p>Transformando negocios con tecnología inteligente.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#soluciones">Soluciones</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Aviso Legal</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2025</span> Infinity Computer Solutions. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script para partículas flotantes en la sección de contacto
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('contactParticles');
+            if (!container) return;
+            
+            // Crear partículas
+            function createParticles() {
+                const particleCount = 15;
+                const colors = ['rgba(99, 102, 241, 0.2)', 'rgba(79, 70, 229, 0.2)', 'rgba(165, 180, 252, 0.2)'];
+                
+                for (let i = 0; i < particleCount; i++) {
+                    const particle = document.createElement('div');
+                    particle.className = 'contact-particle';
+                    
+                    // Tamaño aleatorio entre 4px y 12px
+                    const size = Math.random() * 8 + 4;
+                    
+                    // Posición inicial aleatoria
+                    const posX = Math.random() * 100;
+                    const posY = Math.random() * 100;
+                    
+                    // Duración de la animación entre 15s y 30s
+                    const duration = Math.random() * 15 + 15;
+                    
+                    // Retraso inicial aleatorio
+                    const delay = Math.random() * -30;
+                    
+                    // Color aleatorio
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    
+                    // Aplicar estilos
+                    particle.style.width = `${size}px`;
+                    particle.style.height = `${size}px`;
+                    particle.style.background = color;
+                    particle.style.left = `${posX}%`;
+                    particle.style.top = `${posY}%`;
+                    particle.style.animationDuration = `${duration}s`;
+                    particle.style.animationDelay = `${delay}s`;
+                    
+                    container.appendChild(particle);
+                }
+            }
+            
+            // Inicializar partículas
+            createParticles();
+            
+            // Recrear partículas al redimensionar la ventana
+            let resizeTimer;
+            window.addEventListener('resize', function() {
+                clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(function() {
+                    container.innerHTML = '';
+                    createParticles();
+                }, 250);
+            });
+        });
+        
+        // Animación del formulario de contacto
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contactForm');
+            if (!form) return;
+            
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Agregar clase de envío
+                form.classList.add('submitting');
+                
+                // Simular envío (reemplazar con lógica real)
+                setTimeout(function() {
+                    form.classList.remove('submitting');
+                    form.classList.add('submitted');
+                    form.reset();
+                    
+                    // Mostrar mensaje de éxito
+                    const successMessage = document.createElement('div');
+                    successMessage.className = 'form-success';
+                    successMessage.innerHTML = `
+                        <i class="fas fa-check-circle"></i>
+                        <p>¡Mensaje enviado con éxito! Nos pondremos en contacto contigo pronto.</p>
+                    `;
+                    form.appendChild(successMessage);
+                    
+                    // Desaparecer después de 5 segundos
+                    setTimeout(() => {
+                        successMessage.style.opacity = '0';
+                        setTimeout(() => {
+                            successMessage.remove();
+                            form.classList.remove('submitted');
+                        }, 500);
+                    }, 5000);
+                }, 1500);
+            });
+        });
+    </script>
+    <script src="script.js" defer></script>
+</body>
+</html>
