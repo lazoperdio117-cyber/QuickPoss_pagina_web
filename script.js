@@ -1,6 +1,25 @@
 document.addEventListener('DOMContentLoaded', () => {
     const APK_URL = 'apk/QuickPos.apk';
 
+    // --- Menú móvil (hamburguesa) ---
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    if (hamburger && navLinks) {
+        hamburger.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active', isOpen);
+        });
+
+        // Cerrar el menú al hacer clic en cualquier enlace
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    }
+
     // --- Modal de Tutorial ---
     const modal = document.getElementById('tutorialModal');
     const closeModalBtn = modal ? modal.querySelector('.close-modal') : null;
