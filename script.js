@@ -4,19 +4,33 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Menú móvil (hamburguesa) ---
     const hamburger = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
+    const navOverlay = document.querySelector('.nav-overlay');
 
-    if (hamburger && navLinks) {
+    function setMenuState(isOpen) {
+        if (!hamburger || !navLinks || !navOverlay) return;
+
+        hamburger.classList.toggle('active', isOpen);
+        navLinks.classList.toggle('active', isOpen);
+        navOverlay.classList.toggle('active', isOpen);
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+    }
+
+    if (hamburger && navLinks && navOverlay) {
         hamburger.addEventListener('click', () => {
-            const isOpen = navLinks.classList.toggle('active');
-            hamburger.classList.toggle('active', isOpen);
+            const isOpen = !navLinks.classList.contains('active');
+            setMenuState(isOpen);
         });
 
         // Cerrar el menú al hacer clic en cualquier enlace
         navLinks.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                hamburger.classList.remove('active');
+                setMenuState(false);
             });
+        });
+
+        // Cerrar al tocar el fondo opaco
+        navOverlay.addEventListener('click', () => {
+            setMenuState(false);
         });
     }
 

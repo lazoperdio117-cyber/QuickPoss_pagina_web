@@ -1056,29 +1056,58 @@ footer {
     }
 
     .navbar {
-        padding: 0.75rem 1.25rem;
+        padding: 0.5rem 1rem;
     }
 
     .logo {
-        font-size: 1.2rem;
-        max-width: 60%;
+        font-size: 1.1rem;
+        max-width: 55%;
     }
 
     .nav-links {
         display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: rgba(15, 23, 42, 0.98);
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: 55vw;
+        max-width: 340px;
+        background-color: #020617;
+        opacity: 1;
         flex-direction: column;
-        padding: 2rem;
-        gap: 1rem;
-        border-top: 1px solid var(--border-color);
+        padding: 5rem 1.5rem 2rem;
+        gap: 1.25rem;
+        border-left: 1px solid var(--border-color);
+        box-shadow: -16px 0 40px rgba(0, 0, 0, 0.85);
+        border-radius: 16px 0 0 16px;
+        z-index: 1200;
+    }
+
+    .nav-links a {
+        color: var(--text-primary);
     }
 
     .nav-links.active {
         display: flex;
+    }
+
+    .nav-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 55vw; /* misma proporción que ocupa el panel del menú */
+        bottom: 0;
+        background: rgba(15, 23, 42, 0.65);
+        backdrop-filter: blur(4px);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.2s ease, visibility 0.2s ease;
+        z-index: 1100;
+    }
+
+    .nav-overlay.active {
+        opacity: 1;
+        visibility: visible;
     }
 
     .hamburger {
